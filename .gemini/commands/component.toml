@@ -1,0 +1,6 @@
+description = 'Create a new UI component and test file'
+
+prompt = ''' 
+    You will be making a new Vue component for this app as decribed here - {{args}}
+
+ '''
